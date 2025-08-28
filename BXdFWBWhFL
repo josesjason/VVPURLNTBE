@@ -1,0 +1,28 @@
+import random
+
+# Generate a list of random numbers between 1 and 100
+random_numbers = [random.randint(1, 100) for _ in range(20)]
+
+# Sort the list in ascending order
+random_numbers.sort()
+
+# Print the sorted list
+print(random_numbers)
+
+# Calculate the sum of the list
+total_sum = sum(random_numbers)
+
+# Print the sum
+print("Total sum:", total_sum)
+
+# Find the smallest number in the list
+smallest_number = min(random_numbers)
+
+# Print the smallest number
+print("Smallest number:", smallest_number)
+
+# Find the largest number in the list
+largest_number = max(random_numbers)
+
+# Print the largest number
+print("Largest number:", largest_number)
